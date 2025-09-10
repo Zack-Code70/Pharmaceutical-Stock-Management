@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1720055961 source:c:\users\fa\desktop\stock medical management\medical management 2\medical management\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+
